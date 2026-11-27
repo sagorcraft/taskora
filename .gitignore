@@ -1,0 +1,82 @@
+
+# =====================================
+# Dependencies
+# =====================================
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# =====================================
+# Environment Variables / Secrets
+# =====================================
+.env
+.env.*
+!.env.example
+
+client/.env
+client/.env.*
+!client/.env.example
+
+server/.env
+server/.env.*
+!server/.env.example
+
+# =====================================
+# Build Files
+# =====================================
+client/dist/
+server/dist/
+dist/
+build/
+
+# =====================================
+# Uploads
+# =====================================
+server/uploads/*
+!server/uploads/.gitkeep
+
+# =====================================
+# Logs
+# =====================================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =====================================
+# Cache
+# =====================================
+.cache/
+.parcel-cache/
+.vite/
+.eslintcache
+
+# =====================================
+# Testing / Coverage
+# =====================================
+coverage/
+
+# =====================================
+# OS Files
+# =====================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================================
+# Editor Files
+# =====================================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# =====================================
+# Temporary Files
+# =====================================
+*.tmp
+*.temp
+temp/
+tmp/
